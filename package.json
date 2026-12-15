@@ -1,0 +1,10 @@
+{
+  "name": "handybau",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lokale HandyBau-Entwicklungsanwendung",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test smoke.test.js"
+  }
+}

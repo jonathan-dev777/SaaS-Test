@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#155eef">
+  <title>HandyBau – Betriebsverwaltung</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#" data-nav="dashboard"><span class="brand-mark">H</span><span>HandyBau</span></a>
+      <nav class="main-nav" aria-label="Hauptnavigation">
+        <a data-nav="dashboard"><span class="nav-icon">▦</span><span class="nav-label">Dashboard</span></a>
+        <a data-nav="projects"><span class="nav-icon">▱</span><span class="nav-label">Projekte</span></a>
+        <a data-nav="measurements"><span class="nav-icon">⌁</span><span class="nav-label">Aufmaß</span></a>
+        <a data-nav="offers"><span class="nav-icon">▤</span><span class="nav-label">Angebote</span></a>
+        <a data-nav="invoices"><span class="nav-icon">▣</span><span class="nav-label">Rechnungen</span></a>
+        <a data-nav="planning"><span class="nav-icon">◷</span><span class="nav-label">Planung</span></a>
+        <a data-nav="time"><span class="nav-icon">◴</span><span class="nav-label">Zeiterfassung</span></a>
+        <a data-nav="customers"><span class="nav-icon">♙</span><span class="nav-label">Kunden</span></a>
+        <a data-nav="employees"><span class="nav-icon">♧</span><span class="nav-label">Mitarbeiter</span></a>
+        <a data-nav="analytics"><span class="nav-icon">▥</span><span class="nav-label">Auswertungen</span></a>
+        <a data-nav="settings"><span class="nav-icon">⚙</span><span class="nav-label">Einstellungen</span></a>
+      </nav>
+      <div class="profile-wrap">
+        <button class="profile-button" data-action="profile-menu">
+          <span class="avatar avatar-blue" id="profile-avatar">HB</span>
+          <span class="profile-copy"><strong id="profile-name">Betriebsinhaber</strong><small id="profile-company">Mein Unternehmen</small></span>
+          <span class="profile-chevron">⌄</span>
+        </button>
+        <div class="profile-menu hidden" id="profile-menu">
+          <button data-nav="settings">Unternehmenseinstellungen</button>
+          <button data-action="profile-edit">Profil bearbeiten</button>
+        </div>
+      </div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar">
+        <div><h1 id="page-title">Dashboard</h1><p id="page-subtitle"></p></div>
+        <div class="topbar-actions"><button class="icon-button" aria-label="Suche" data-action="global-search">⌕</button><button class="icon-button notification-button" aria-label="Benachrichtigungen" data-action="notifications">♧<span class="notification-dot"></span></button></div>
+      </header>
+      <section id="content" class="content" tabindex="-1"></section>
+    </main>
+  </div>
+  <div id="modal-root"></div>
+  <div id="toast-root" class="toast-root" aria-live="polite"></div>
+</body>
+</html>
